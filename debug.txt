@@ -1,0 +1,366 @@
+2025-09-20 18:22:53 - Incoming data: Array
+(
+    [message] => சண்டாள டு பேரன்ட்ஸ் அட்மின் ஸ்பீக்கிங்
+    [route_number] => R101
+    [user_id] => ADMIN123
+    [user_type] => admin
+)
+
+2025-09-20 18:22:57 - Incoming data: Array
+(
+    [message] => சண்டாள டு பேரன்ட்ஸ் அட்மின் ஸ்பீக்கிங்
+    [route_number] => R101
+    [user_id] => ADMIN123
+    [user_type] => admin
+)
+
+2025-09-20 18:25:28 - Incoming data: 
+2025-09-20 18:25:28 - ERROR: Missing fields
+2025-09-20 18:26:34 - Incoming data: Array
+(
+    [user_type] => driver
+    [user_id] => DRIVER123
+    [message] => Bus is late by 30 minutes
+    [route_number] => R101
+)
+
+2025-09-20 18:29:19 - Incoming data: Array
+(
+    [user_type] => driver
+    [user_id] => DRIVER123
+    [message] => Bus is late by 30 minutes
+    [route_number] => R101
+)
+
+2025-09-20 18:29:19 - SUCCESS: Alert stored: Bus is late by 30 minutes
+2025-09-20 18:30:32 - Incoming data: 
+2025-09-20 18:30:32 - ERROR: Missing fields
+2025-09-20 18:31:27 - Incoming data: Array
+(
+    [message] => பயர் இந்த பஸ் ஸ்டாண்ட் பேரன்ட்ஸ்
+    [route_number] => R101
+    [user_id] => ADMIN123
+    [user_type] => admin
+)
+
+2025-09-20 18:31:27 - SUCCESS: Alert stored: பயர் இந்த பஸ் ஸ்டாண்ட் பேரன்ட்ஸ்
+2025-09-20 18:32:08 - Incoming data: Array
+(
+    [message] => பயர் இந்த பஸ் இன்பார்ம் பேரன்ட்ஸ்
+    [route_number] => R101
+    [user_id] => ADMIN123
+    [user_type] => admin
+)
+
+2025-09-20 18:32:08 - SUCCESS: Alert stored: பயர் இந்த பஸ் இன்பார்ம் பேரன்ட்ஸ்
+2025-09-20 18:33:33 - Incoming data: 
+2025-09-20 18:33:33 - ERROR: Missing fields
+2025-09-21 07:58:02 - Incoming data: Array
+(
+    [message] => சன் டைரக்ட் டு பேரன்ட்ஸ்
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-21 07:58:02 - WARNING: User not found: driver - DRIVER123
+2025-09-21 07:58:02 - SUCCESS: Alert stored: சன் டைரக்ட் டு பேரன்ட்ஸ்
+2025-09-21 07:58:51 - Incoming data: Array
+(
+    [message] => ஹாய்
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-21 07:58:51 - WARNING: User not found: driver - DRIVER123
+2025-09-21 07:58:51 - SUCCESS: Alert stored: ஹாய்
+2025-09-21 07:59:30 - Incoming data: Array
+(
+    [message] => ஹலோ சார் பஸ் நம்பர் என்ன
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-21 07:59:30 - WARNING: User not found: driver - DRIVER123
+2025-09-21 07:59:30 - SUCCESS: Alert stored: ஹலோ சார் பஸ் நம்பர் என்ன
+2025-09-21 08:04:46 - Incoming data: Array
+(
+    [message] => பயர் ஆன் தி பஸ் எமர்ஜென்சி
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-21 08:04:46 - WARNING: User not found: driver - DRIVER123
+2025-09-21 08:04:46 - SUCCESS: Alert stored: பயர் ஆன் தி பஸ் எமர்ஜென்சி
+2025-09-21 08:05:30 - Incoming data: Array
+(
+    [message] => பயர் இந்த பஸ் எமர்ஜென்சி
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-21 08:05:30 - WARNING: User not found: driver - DRIVER123
+2025-09-21 08:05:30 - SUCCESS: Alert stored: பயர் இந்த பஸ் எமர்ஜென்சி
+2025-09-21 08:20:03 - Incoming data: Array
+(
+    [message] => பயர் இந்த பஸ்
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-21 08:20:03 - WARNING: User not found: driver - DRIVER123
+2025-09-21 08:20:03 - SUCCESS: Alert stored: பயர் இந்த பஸ்
+2025-09-21 08:22:14 - Incoming data: Array
+(
+    [message] => திஸ் இஸ் ஆன் எமர்ஜென்சி ஹெல்ப்
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-21 08:22:14 - WARNING: User not found: driver - DRIVER123
+2025-09-21 08:22:14 - SUCCESS: Alert stored: திஸ் இஸ் ஆன் எமர்ஜென்சி ஹெல்ப்
+2025-09-21 08:26:42 - Incoming data: Array
+(
+    [user_type] => driver
+    [user_id] => DRIVER123
+    [message] => Bus is fire
+    [route_number] => R101
+)
+
+2025-09-21 08:26:42 - WARNING: User not found: driver - DRIVER123
+2025-09-21 08:26:42 - SUCCESS: Alert stored: Bus is fire
+2025-09-21 08:31:51 - Incoming data: Array
+(
+    [message] => எமர்ஜென்சி ஃபயர் இன் தி பஸ்
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-21 08:31:51 - WARNING: User not found: driver - DRIVER123
+2025-09-21 08:31:51 - SUCCESS: Alert stored: எமர்ஜென்சி ஃபயர் இன் தி பஸ்
+2025-09-21 08:35:56 - Incoming data: Array
+(
+    [message] => எமர்ஜென்சி ஹெல்ப்
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-21 08:35:56 - WARNING: User not found: driver - DRIVER123
+2025-09-21 08:35:56 - SUCCESS: Alert stored: எமர்ஜென்சி ஹெல்ப்
+2025-09-21 08:36:58 - Incoming data: Array
+(
+    [message] => எமர்ஜென்சி
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-21 08:36:58 - WARNING: User not found: driver - DRIVER123
+2025-09-21 08:36:58 - SUCCESS: Alert stored: எமர்ஜென்சி
+2025-09-21 08:41:09 - Incoming data: Array
+(
+    [message] => emergency
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-21 08:41:09 - WARNING: User not found: driver - DRIVER123
+2025-09-21 08:41:09 - SUCCESS: Alert stored: emergency
+2025-09-21 08:41:46 - Incoming data: Array
+(
+    [message] => அட்டென்ஷன் emergency
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-21 08:41:46 - WARNING: User not found: driver - DRIVER123
+2025-09-21 08:41:46 - SUCCESS: Alert stored: அட்டென்ஷன் emergency
+2025-09-21 08:57:43 - Incoming data: Array
+(
+    [message] => emergency
+    [route_number] => R101
+    [user_id] => ADMIN123
+    [user_type] => admin
+)
+
+2025-09-21 08:57:43 - SUCCESS: Alert stored: emergency
+2025-09-21 08:59:18 - Incoming data: Array
+(
+    [message] => பயர் இந்த பஸ்
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-21 08:59:18 - WARNING: User not found: driver - DRIVER123
+2025-09-21 08:59:18 - SUCCESS: Alert stored: பயர் இந்த பஸ்
+2025-09-21 09:01:42 - Incoming data: Array
+(
+    [message] => fire இந்த பஸ்
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-21 09:01:42 - WARNING: User not found: driver - DRIVER123
+2025-09-21 09:01:42 - SUCCESS: Alert stored: fire இந்த பஸ்
+2025-09-21 11:12:47 - Incoming data: Array
+(
+    [message] => emergency
+    [route_number] => R101
+    [user_id] => ADMIN123
+    [user_type] => admin
+)
+
+2025-09-21 11:12:48 - SUCCESS: Alert stored: emergency
+2025-09-21 11:13:14 - Incoming data: Array
+(
+    [message] => emergency
+    [route_number] => R101
+    [user_id] => ADMIN123
+    [user_type] => admin
+)
+
+2025-09-21 11:13:14 - SUCCESS: Alert stored: emergency
+2025-09-21 11:46:17 - Incoming data: Array
+(
+    [message] => fire இன் பஸ்
+    [route_number] => R101
+    [user_id] => ADMIN123
+    [user_type] => admin
+)
+
+2025-09-21 11:46:17 - SUCCESS: Alert stored: fire இன் பஸ்
+2025-09-21 11:49:01 - Incoming data: Array
+(
+    [message] => emergency ஃfire இன் பஸ்
+    [route_number] => R101
+    [user_id] => ADMIN123
+    [user_type] => admin
+)
+
+2025-09-21 11:49:01 - SUCCESS: Alert stored: emergency ஃfire இன் பஸ்
+2025-09-21 11:50:19 - Incoming data: Array
+(
+    [message] => emergency
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-21 11:50:19 - WARNING: User not found: driver - DRIVER123
+2025-09-21 11:50:19 - SUCCESS: Alert stored: emergency
+2025-09-21 11:51:10 - Incoming data: Array
+(
+    [message] => emergency
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-21 11:51:10 - WARNING: User not found: driver - DRIVER123
+2025-09-21 11:51:10 - SUCCESS: Alert stored: emergency
+2025-09-21 11:51:21 - Incoming data: Array
+(
+    [message] => emergency
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-21 11:51:21 - WARNING: User not found: driver - DRIVER123
+2025-09-21 11:51:21 - SUCCESS: Alert stored: emergency
+2025-09-21 11:52:23 - Incoming data: Array
+(
+    [message] => emergency fire இந்த பஸ்
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-21 11:52:23 - WARNING: User not found: driver - DRIVER123
+2025-09-21 11:52:23 - SUCCESS: Alert stored: emergency fire இந்த பஸ்
+2025-09-22 06:12:11 - Incoming data: Array
+(
+    [message] => emergency
+    [route_number] => R101
+    [user_id] => ADMIN123
+    [user_type] => admin
+)
+
+2025-09-22 06:12:11 - SUCCESS: Alert stored: emergency
+2025-09-22 09:39:09 - Incoming data: Array
+(
+    [message] => emergency
+    [route_number] => R101
+    [user_id] => ADMIN123
+    [user_type] => admin
+)
+
+2025-09-22 09:39:09 - SUCCESS: Alert stored: emergency
+2025-09-22 19:39:29 - Incoming data: Array
+(
+    [message] => emergency ஃfire இன் தி பஸ்
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-22 19:39:29 - WARNING: User not found: driver - DRIVER123
+2025-09-22 19:39:29 - SUCCESS: Alert stored: emergency ஃfire இன் தி பஸ்
+2025-09-23 07:07:14 - Incoming data: Array
+(
+    [message] => emergency சண்டாலட்
+    [route_number] => R101
+    [user_id] => ADMIN123
+    [user_type] => admin
+)
+
+2025-09-23 07:07:14 - SUCCESS: Alert stored: emergency சண்டாலட்
+2025-09-23 08:32:42 - Incoming data: Array
+(
+    [message] => emergency
+    [route_number] => R101
+    [user_id] => ADMIN123
+    [user_type] => admin
+)
+
+2025-09-23 08:32:42 - SUCCESS: Alert stored: emergency
+2025-09-25 06:08:48 - Incoming data: Array
+(
+    [message] => இப்ப emergency
+    [route_number] => R101
+    [user_id] => ADMIN123
+    [user_type] => admin
+)
+
+2025-09-25 06:08:48 - SUCCESS: Alert stored: இப்ப emergency
+2025-09-25 07:51:32 - Incoming data: Array
+(
+    [message] => emergency ஃfire அண்ட் பெஸ்ட்
+    [route_number] => R101
+    [user_id] => DRIVER123
+    [user_type] => driver
+)
+
+2025-09-25 07:51:32 - WARNING: User not found: driver - DRIVER123
+2025-09-25 07:51:32 - SUCCESS: Alert stored: emergency ஃfire அண்ட் பெஸ்ட்
+2025-10-16 11:29:03 - Incoming data: Array
+(
+    [message] => emergency
+    [route_number] => R101
+    [user_id] => ADMIN123
+    [user_type] => admin
+)
+
+2025-10-16 11:29:03 - SUCCESS: Alert stored: emergency

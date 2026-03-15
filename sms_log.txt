@@ -1,0 +1,8 @@
+2025-08-14 07:05:13 - Phone: 7200920730 - OTP: 826877 - Response: {"return":false,"status_code":412,"message":"Invalid Authentication, Check Authorization Key"}
+2025-08-14 07:08:14 - Phone: 7200920730 - OTP: 178412 - Response: {"return":false,"status_code":412,"message":"Invalid Authentication, Check Authorization Key"}
+2025-08-15 07:06:10 - Phone: 7200920730 - OTP: 341373 - Response: 
+2025-08-15 07:10:07 - Phone: 7200920730 - OTP: 616655 - Response: {"return":false,"status_code":408,"message":"Invalid Route"}
+2025-08-15 07:12:08 - Phone: 7200920730 - OTP: 513486 - Response: {"return":false,"status_code":408,"message":"Invalid Route"}
+2025-08-15 07:13:27 - Phone: 7200920730 - OTP: 369443 - Response: {"return":false,"status_code":408,"message":"Invalid Route"}
+2025-08-15 07:16:09 - Phone: 7200920730 - OTP: 262467 - Response: {"return":false,"status_code":408,"message":"Invalid Route"}
+2025-08-15 07:30:56 - Phone: 7200920730 - OTP: 443421 - Response: {"return":false,"status_code":408,"message":"Invalid Route"}
